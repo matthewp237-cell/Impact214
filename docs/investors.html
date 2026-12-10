@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investor Relations — IMPACT 214</title>
+  <meta name="description" content="Fund performance, reports, updates and contacts for IMPACT 214 investors and donors.">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="investors">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Investor relations</p>
+          <h1 style="margin-top:12px">Transparent by <em>design</em></h1>
+          <p class="lede">Fund metrics, reports and updates for investors, donors and stakeholders. Figures update automatically as deals close.</p>
+        </div>
+        <img class="blend" src="assets/img/investors.jpg" alt="Illustration: students presenting a quarterly report to community investors">
+      </div>
+      <div id="sample-notice" style="margin-top:28px"></div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="kpis">
+      <div class="kpi"><div class="num" data-stat="raised">—</div><div class="lbl">Fund size</div></div>
+      <div class="kpi"><div class="num" data-stat="deployed">—</div><div class="lbl">Capital deployed</div></div>
+      <div class="kpi"><div class="num" data-stat="reserve">—</div><div class="lbl">Cash reserve</div></div>
+      <div class="kpi"><div class="num" data-stat="deals">—</div><div class="lbl">Portfolio organizations</div></div>
+      <div class="kpi"><div class="num" data-stat="rate">—</div><div class="lbl">Weighted avg. loan rate</div></div>
+    </div>
+    <div class="chart-card" style="margin-top:16px"><h3>Portfolio split</h3><p class="sub">By cause area, as a share of the total fund · Return target: match or exceed U.S. inflation</p><div id="split-cause"></div></div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap">
+        <div><p class="eyebrow">Documents</p><h2 style="margin-top:12px">Reports &amp; <em>filings</em></h2></div>
+        <span class="muted small">Quarterly and annual reports cover financial performance and social outcomes.</span>
+      </div>
+      <div class="table-scroll">
+        <table class="data" id="reports"><thead><tr><th>Document</th><th>Type</th><th>Published</th><th class="num"></th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <p class="eyebrow">Fund updates</p>
+        <h2 style="margin-top:12px">What’s <em>new</em></h2>
+        <form class="form" data-form="IR subscription" data-success="You're subscribed — quarterly reports will arrive by email." style="margin-top:32px">
+          <p class="muted" style="margin:0">Get quarterly and annual reports by email.</p>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="row-2">
+            <label>Name<input name="name" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <label>I am a…
+            <select name="relationship"><option>Current investor</option><option>Current donor</option><option>Prospective investor or donor</option><option>Community partner</option><option>Student or alum</option></select>
+          </label>
+          <div><button class="btn" type="submit">Subscribe to updates</button></div>
+          <div class="form-msg" role="status"></div>
+        </form>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <p class="eyebrow">FAQ</p>
+        <h2 style="margin-top:12px">Investor <em>questions</em></h2>
+        <div class="faq" id="faq" style="margin-top:32px"></div>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Contact investor relations</h3>
+          <p style="margin-bottom:20px">Questions about your investment, a report, or a capital commitment? The student IR team replies within two business days.</p>
+          <form class="form" data-form="IR inquiry" data-success="Thanks — the IR team will reply within two business days.">
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label>Name<input name="name" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+            <label>Topic<select name="topic"><option>Making an investment</option><option>Making a donation</option><option>My existing investment</option><option>Reports &amp; data</option><option>Other</option></select></label>
+            <label>Message<textarea name="message" required></textarea></label>
+            <div><button class="btn" type="submit">Send message</button></div>
+            <div class="form-msg" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="data/site-data.js"></script>
+<script src="data/deals.js"></script>
+<script src="js/hermes-core.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

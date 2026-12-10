@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hermes — IMPACT 214 deal bot</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="hermes">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero" style="padding-bottom:40px">
+    <div class="wrap">
+      <p class="eyebrow">Team tool</p>
+      <h1 style="margin-top:12px">Hermes, the <em>deal bot</em></h1>
+      <p class="lede">Describe a closed deal in plain English. Hermes builds the tombstone, recalculates the portfolio split and gives you the updated <code>data/deals.js</code> to publish.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap hermes-grid">
+      <!-- LEFT: chat + editor -->
+      <div>
+        <div class="chat">
+          <div class="chat-log" id="log" aria-live="polite"></div>
+          <form class="chat-input" id="chat-form">
+            <textarea id="chat-text" placeholder="e.g. We invested $5,000 in GreenRoute Grocery via a SAFE note for healthy food access in West Dallas on Oct 8, 2026" aria-label="Describe a deal"></textarea>
+            <button class="btn" type="submit">Send</button>
+          </form>
+          <div class="examples" id="examples"></div>
+        </div>
+
+        <form class="form card" id="deal-form" style="margin-top:24px" autocomplete="off">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h3>Deal details</h3><span class="muted small">Edit anything Hermes got wrong</span></div>
+          <div class="row-2">
+            <label>Organization<input name="name" required></label>
+            <label>Amount (USD)<input name="amount" type="number" min="1" required></label>
+          </div>
+          <div class="row-2">
+            <label>Cause area<select name="cause" required></select></label>
+            <label>Instrument<select name="instrument" required></select></label>
+          </div>
+          <div class="row-2">
+            <label>Interest rate % (loans)<input name="rate" type="number" step="0.1" min="0"></label>
+            <label>Term (months)<input name="termMonths" type="number" min="1"></label>
+          </div>
+          <div class="row-2">
+            <label>Location<input name="location" list="places" required></label>
+            <label>Date closed<input name="date" type="date" required></label>
+          </div>
+          <label>One-line summary<input name="summary" placeholder="What the organization does"></label>
+          <label>Impact metric<input name="metric" placeholder="e.g. 120 students served"></label>
+          <label style="display:flex;gap:10px;align-items:center;grid-template-columns:none"><input type="checkbox" name="sample" style="width:auto"> Mark as illustrative (sample) deal</label>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" type="submit" id="add-btn">Add to portfolio</button>
+            <button class="btn ghost" type="button" id="clear-btn">Clear</button>
+          </div>
+          <datalist id="places"></datalist>
+        </form>
+      </div>
+
+      <!-- RIGHT: live outputs -->
+      <div class="sticky-col">
+        <div class="chart-card">
+          <h3>Tombstone preview</h3>
+          <div class="tomb-frame" id="preview" style="margin-top:14px;max-width:300px"></div>
+          <div class="toolbar" style="justify-content:center"><button class="btn sm ghost" type="button" id="dl-png">PNG</button><button class="btn sm ghost" type="button" id="dl-svg">SVG</button></div>
+        </div>
+        <div class="chart-card" style="margin-top:16px">
+          <h3>Portfolio split <span class="muted small" id="split-meta"></span></h3>
+          <p class="sub" id="split-warn"></p>
+          <div id="split"></div>
+        </div>
+        <div class="chart-card" style="margin-top:16px">
+          <h3>Working portfolio <span class="muted small" id="count"></span></h3>
+          <ul class="list-clean draft-list" id="drafts" style="margin-top:12px"></ul>
+          <div class="toolbar">
+            <button class="btn sm" type="button" id="export">Download deals.js</button>
+            <button class="btn sm ghost" type="button" id="copy">Copy</button>
+            <button class="btn sm ghost" type="button" id="dl-all">All tombstones</button>
+            <button class="btn sm ghost" type="button" id="reset">Reset</button>
+          </div>
+          <p class="muted small" style="margin-top:14px">Publish: replace <code>data/deals.js</code> in the repo with the download and push. Every page updates automatically. Your working copy is saved in this browser until you reset.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="data/site-data.js"></script>
+<script src="data/deals.js"></script>
+<script src="js/hermes-core.js"></script>
+<script src="js/site.js"></script>
+<script src="js/hermes-app.js"></script>
+</body>
+</html>

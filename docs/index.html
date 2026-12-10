@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IMPACT 214 — Student-led impact investing in Dallas</title>
+<meta name="claude:search" content="IMPACT 214 SMU student impact investment fund Dallas Vasowatch tombstone portfolio">
+  <meta name="description" content="IMPACT 214 is a student-led, faculty-advised impact investment fund generating financial returns and measurable social impact in Dallas-Fort Worth.">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1>IMPACT 214 turns student capital<br>into <em>lasting Dallas impact</em><sup>[1]</sup></h1>
+      <p class="footnote">[1] “Rather than simply donating funds, the fund makes calculated investments that aim to generate sustainable social change while preserving and growing its financial assets.”
+        <span class="attr">— The IMPACT 214 Fund Brief</span></p>
+      <div class="hero-ctas">
+        <a class="btn" href="get-involved.html#invest">Invest in the fund</a>
+        <a class="btn ghost" href="portfolio.html">See the portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="num" data-stat="raised">$18,000</div><div class="lbl">Raised by students</div></div>
+      <div class="stat"><div class="num" data-stat="deals">4</div><div class="lbl">Portfolio organizations</div></div>
+      <div class="stat"><div class="num" data-stat="causes">4</div><div class="lbl">Cause areas</div></div>
+      <div class="stat"><div class="num" data-stat="founded">2025</div><div class="lbl">Founded at SMU</div></div>
+    </div>
+  </div>
+
+  <!-- CAUSE SCROLLER (YC "During / Now" swipe) -->
+  <section>
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Where the capital goes</p>
+        <h2 style="margin-top:12px">Four problems. <em>One</em> Dallas.</h2>
+      </div>
+      <div class="scroller">
+        <div class="side">
+          <div class="cap">The problem</div>
+          <div class="cause-card" id="cause-left" aria-live="polite"></div>
+        </div>
+        <ul class="cause-names" id="cause-names" aria-label="Cause areas"></ul>
+        <div class="side">
+          <div class="cap">The investment</div>
+          <div class="tomb-frame" id="cause-right"></div>
+          <div class="caption" id="cause-right-cap"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- WHAT IS -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">What is IMPACT 214?</p>
+        <h2 style="margin-top:12px">Hands-on impact investing, <em>run by students</em></h2>
+        <p class="lede" style="margin-top:20px">IMPACT 214 was founded in 2025 to give students hands-on experience designing and managing investments that create positive social and environmental change while achieving sustainable financial returns.</p>
+        <p class="muted"><strong>Mission:</strong> establish a sustainable impact investment fund managed by students, ensuring long-term financial growth and measurable community benefits.</p>
+        <p class="muted"><strong>Purpose:</strong> give students real-world experience in impact investing while fostering social and economic change in the Dallas community.</p>
+        <p style="margin-top:24px"><a class="arrow-link" href="strategy.html">Read the investment strategy</a></p>
+      </div>
+      <img class="blend" src="assets/img/fund-brief-cover.jpg" alt="Illustration of Dallas Hall at SMU in autumn" loading="lazy">
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How the fund works</p>
+        <h2 style="margin-top:12px">Capital in. <em>Impact</em> out. Returns recycled.</h2>
+      </div>
+      <img class="blend" src="assets/img/students-committee.jpg" alt="Illustration: students reviewing investments around a seminar table" loading="lazy" style="aspect-ratio:21/8;object-fit:cover;margin-bottom:32px">
+      <div class="grid-3">
+        <div class="card" style="background:var(--bg)"><div class="num">01</div><h3>Investors &amp; donors provide capital</h3><p>Investments through the impact investment platform, or tax-deductible grants into the in-class Donor Advised Fund.</p></div>
+        <div class="card" style="background:var(--bg)"><div class="num">02</div><h3>Students run the fund</h3><p>A student investment committee sources deals, runs due diligence and makes funding decisions — with a faculty advisor providing oversight.</p></div>
+        <div class="card" style="background:var(--bg)"><div class="num">03</div><h3>Dallas organizations grow</h3><p>Low-interest debt, SAFE notes and grants help local organizations expand their services. Returns flow back to fund the next class.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT DEALS -->
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap">
+        <div><p class="eyebrow">Recent deals</p><h2 style="margin-top:12px">The <em>portfolio</em></h2></div>
+        <a class="arrow-link" href="portfolio.html">View all investments &amp; portfolio split</a>
+      </div>
+      <div class="tombs" id="home-tombs"></div>
+    </div>
+  </section>
+
+  <!-- IN THE FIELD -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap">
+        <div><p class="eyebrow">In the field</p><h2 style="margin-top:12px">Toured. Listened. <em>Inspired.</em></h2></div>
+        <a class="arrow-link" href="portfolio.html#field">See photos &amp; videos</a>
+      </div>
+      <div id="home-field"></div>
+    </div>
+  </section>
+
+  <!-- CHARACTERISTICS -->
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">What we look for</p>
+        <h2 style="margin-top:12px">Three characteristics of an <em>impact organization</em></h2>
+        <img class="blend" src="assets/img/handshake.jpg" alt="Illustration: a student shaking hands with a local bakery owner" loading="lazy" style="margin-top:24px">
+      </div>
+      <ul class="list-clean">
+        <li><span class="k">i.</span><span>Solves a key human problem</span></li>
+        <li><span class="k">ii.</span><span>Financially and operationally stable</span></li>
+        <li><span class="k">iii.</span><span>Limited negative effects</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:#000;color:#FFFFFF">
+    <div class="wrap center">
+      <img class="blend" src="assets/img/dallas-skyline.jpg" alt="Illustration: Dallas skyline over the Trinity River" loading="lazy" style="max-width:980px;margin:0 auto 40px;opacity:.9">
+      <h2>Be part of the <em>next class</em> of Dallas impact</h2>
+      <p class="lede" style="color:#B9B4A7;margin-top:16px">Invest, donate, mentor a student analyst — or apply for funding for your organization.</p>
+      <div class="hero-ctas">
+        <a class="btn" style="background:#FFFFFF;color:#000!important;border-color:#FFFFFF" href="get-involved.html">Get involved</a>
+        <a class="btn ghost" style="color:#FFFFFF!important;border-color:#FFFFFF" href="get-involved.html#apply">Apply for funding</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="data/site-data.js"></script>
+<script src="data/deals.js"></script>
+<script src="js/hermes-core.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

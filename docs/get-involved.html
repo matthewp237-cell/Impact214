@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Involved — IMPACT 214</title>
+  <meta name="description" content="Invest, donate, mentor or apply for funding from IMPACT 214.">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="involved">
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Get involved</p>
+      <h1 style="margin-top:12px">Impact investing <em>starts here</em></h1>
+      <p class="lede">There are four ways to join IMPACT 214’s network — and one way for Dallas organizations to get funded.</p>
+    </div>
+  </section>
+  <div class="banner" style="margin-bottom:64px"><img class="blend" src="assets/img/neighborhood.jpg" alt="Illustration: a Dallas neighborhood main street with local shops"></div>
+
+  <section style="padding-top:0">
+    <div class="wrap grid-4">
+      <a class="card link-card" id="invest" href="#pledge" data-pledge="Invest"><div class="num">01</div><h3>Invest</h3><p>Provide capital to expand the fund’s reach. Investments run through the impact investment platform, with future returns and a flexible date.</p><span class="arrow-link">Make a commitment →</span></a>
+      <a class="card link-card" id="donate" href="#pledge" data-pledge="Donate (tax-deductible DAF grant)"><div class="num">02</div><h3>Donate</h3><p>Make a tax-deductible gift to the in-class Donor Advised Fund, held in perpetuity to cover operations and long-term success.</p><span class="arrow-link">Make a gift →</span></a>
+      <a class="card link-card" id="mentor" href="#mentor-form"><div class="num">03</div><h3>Mentor</h3><p>Volunteer your expertise to guide student leaders through investment decisions, financial strategy and impact measurement.</p><span class="arrow-link">Volunteer →</span></a>
+      <a class="card link-card" id="join" href="#mentor-form"><div class="num">04</div><h3>Join the class</h3><p>SMU students: become an analyst on the investment committee and help manage a real fund.</p><span class="arrow-link">Express interest →</span></a>
+    </div>
+  </section>
+
+  <!-- PLEDGE -->
+  <section id="pledge" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <p class="eyebrow">Invest or donate</p>
+        <h2 style="margin-top:12px">Make a <em>commitment</em></h2>
+        <p class="muted" style="margin-top:16px">Tell us what you’d like to commit. A student on the investor relations team will follow up with documents and next steps — no money moves through this form.</p>
+        <ul class="list-clean" style="margin-top:28px">
+          <li><span class="k">i.</span><span><strong>Grant · Donor Advised Fund</strong><br><span class="muted">In-class fund (perpetuity) · Tax-deductible</span></span></li>
+          <li><span class="k">ii.</span><span><strong>Investment · Impact Investment Platform</strong><br><span class="muted">Future returns · Flexible date · Managed via GIVS Elevate</span></span></li>
+        </ul>
+        <p style="margin-top:24px"><a class="btn ghost" id="platform-link" href="#" target="_blank" rel="noopener">Invest on GIVS Elevate</a></p>
+      </div>
+      <form class="form card" data-form="Pledge" data-success="Thank you! The IR team will email you documents and next steps within two business days." style="background:var(--bg)">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>I’d like to…
+          <select name="pledge_type" required><option>Invest</option><option>Donate (tax-deductible DAF grant)</option><option>Not sure yet — tell me more</option></select>
+        </label>
+        <div>
+          <div style="font-size:14px;margin-bottom:6px">Amount</div>
+          <div class="amounts">
+            <button type="button" class="chip" data-amount="100" aria-pressed="false">$100</button>
+            <button type="button" class="chip" data-amount="250" aria-pressed="false">$250</button>
+            <button type="button" class="chip" data-amount="500" aria-pressed="false">$500</button>
+            <button type="button" class="chip" data-amount="1000" aria-pressed="false">$1,000</button>
+            <button type="button" class="chip" data-amount="other" aria-pressed="false">Other</button>
+          </div>
+          <input name="amount" type="number" min="1" step="1" placeholder="Amount in USD" required style="margin-top:8px" aria-label="Amount in USD">
+        </div>
+        <div class="row-2">
+          <label>Full name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Cause area preference (optional)<select name="cause_area"></select></label>
+        <label>Note (optional)<textarea name="note" style="min-height:80px"></textarea></label>
+        <div><button class="btn" type="submit">Submit commitment</button></div>
+        <div class="form-msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- APPLY (YC "Apply" swipe) -->
+  <section id="apply">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <p class="eyebrow">For Dallas-Fort Worth organizations</p>
+        <h2 style="margin-top:12px">Apply for <em>funding</em></h2>
+        <p class="muted" style="margin-top:16px">We fund nonprofits and social enterprises working on job access, education, healthy food access and drug prevention in DFW, through low-interest debt, SAFE notes and grants.</p>
+        <ul class="list-clean" style="margin-top:28px">
+          <li><span class="k">1</span><span>Apply below — it takes about 10 minutes.</span></li>
+          <li><span class="k">2</span><span>A student analyst schedules an intro call.</span></li>
+          <li><span class="k">3</span><span>Due diligence: financials, operations, legal, ESG.</span></li>
+          <li><span class="k">4</span><span>Investment committee decision and term sheet.</span></li>
+        </ul>
+        <img class="blend" src="assets/img/handshake.jpg" alt="Illustration: a student shaking hands with a local business owner" loading="lazy" style="margin-top:28px">
+      </div>
+      <form class="form card" data-form="Funding application" data-success="Application received! A student analyst will reach out to schedule an intro call.">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="row-2">
+          <label>Organization name<input name="organization" required></label>
+          <label>Website<input name="website" type="url" placeholder="https://"></label>
+        </div>
+        <div class="row-2">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <div class="row-2">
+          <label>Cause area<select name="cause_area" required></select></label>
+          <label>Neighborhood / city<input name="location" placeholder="e.g. West Dallas" required></label>
+        </div>
+        <div class="row-2">
+          <label>Amount requested (USD)<input name="amount_requested" type="number" min="1" required></label>
+          <label>Preferred structure<select name="structure"><option>Low-interest loan</option><option>SAFE note</option><option>Grant</option><option>Not sure</option></select></label>
+        </div>
+        <label>Organization type<select name="org_type"><option>Nonprofit (501c3)</option><option>Social enterprise / for-profit</option><option>Other</option></select></label>
+        <label>What problem do you solve, and how will this capital help?<textarea name="description" required></textarea></label>
+        <label>How do you measure impact today?<textarea name="impact_measurement" style="min-height:80px"></textarea></label>
+        <div><button class="btn" type="submit">Submit application</button></div>
+        <div class="form-msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- MENTOR / JOIN -->
+  <section id="mentor-form" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <p class="eyebrow">Mentors &amp; students</p>
+        <h2 style="margin-top:12px">Lend your <em>time</em></h2>
+        <p class="muted" style="margin-top:16px">Mentors guide student leaders through investment decisions, financial strategy and impact measurement. Students join the investment committee each semester.</p>
+        <p class="muted">Prefer email? <a href="mailto:join@impact214.com">join@impact214.com</a></p>
+        <img class="blend" src="assets/img/cause-drugs.jpg" alt="Illustration: a mentor talking with a group of teenagers" loading="lazy" style="margin-top:20px">
+      </div>
+      <form class="form card" data-form="Mentor / student interest" data-success="Thanks! Someone from the team will be in touch soon." style="background:var(--bg)">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>I’m interested as a…<select name="role"><option>Mentor</option><option>SMU student</option><option>Alum</option></select></label>
+        <div class="row-2">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Background / expertise<textarea name="background" style="min-height:80px"></textarea></label>
+        <div><button class="btn" type="submit">Send</button></div>
+        <div class="form-msg" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap center">
+      <img class="blend" src="assets/img/dallas-skyline.jpg" alt="Illustration: Dallas skyline" loading="lazy" style="max-width:900px;margin:0 auto 32px">
+      <h2>Get in <em>touch</em></h2>
+      <p class="lede" style="margin-top:12px">6425 Boaz Lane, Dallas, TX 75205 · <a href="mailto:Ops@impact214.com">Ops@impact214.com</a></p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="data/site-data.js"></script>
+<script src="data/deals.js"></script>
+<script src="js/hermes-core.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
