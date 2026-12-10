@@ -332,13 +332,13 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; margin-top: 40
 /* Institutional look for cause-area cards too (delete to restore full color) */
 img.card-img { filter: grayscale(1) sepia(.25) hue-rotate(180deg) saturate(.9) contrast(1.05); }
 
-/* Home hero: Dallas skyline behind a navy overlay (institutional look) */
+/* Home hero: drawn Dallas skyline on navy (institutional look) */
 body[data-page="home"] .hero {
-  position: relative; color: #FFFFFF; margin: 0 0 56px;
+  position: relative; color: #FFFFFF; margin: 0 0 56px; padding-bottom: calc(clamp(900px, 100vw, 1600px) * 0.2875 + 32px);
   background:
-    linear-gradient(180deg, rgba(11,31,58,.86) 0%, rgba(11,31,58,.78) 55%, rgba(11,31,58,.92) 100%),
-    url("../assets/img/dallas-skyline.jpg") center 60% / cover no-repeat;
-  filter: none;
+    linear-gradient(180deg, rgba(11,31,58,1) 0%, rgba(11,31,58,0) 45%),
+    url("../assets/img/dallas-skyline-drawn.svg") center bottom / clamp(900px, 100vw, 1600px) auto no-repeat,
+    #0B1F3A;
 }
 body[data-page="home"] .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #C5A572; }
 body[data-page="home"] .hero h1 { color: #FFFFFF; }
