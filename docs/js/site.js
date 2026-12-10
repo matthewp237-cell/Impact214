@@ -258,7 +258,7 @@
         $$("button", names).forEach(function (b, j) { b.classList.toggle("on", j === i); b.setAttribute("aria-pressed", j === i); });
         var deals = DEALS.filter(function (d) { return d.cause === c.id; });
         var amt = deals.reduce(function (s, d) { return s + d.amount; }, 0);
-        left.innerHTML = (c.image ? '<img class="card-img" src="' + c.image + '" alt="Illustration: ' + esc(c.name) + '">' : "") + '<div><div class="eyebrow"><span class="dot" style="background:' + c.color + '"></span>Cause area 0' + (i + 1) + '</div><h3 style="margin-top:16px;font-size:32px">' + esc(c.name) + "</h3><p>" + esc(c.blurb) + "</p></div>" +
+        left.innerHTML = (c.image ? '<img class="card-img" src="' + c.image + '" alt="' + esc(c.name) + '">' : "") + '<div><div class="eyebrow"><span class="dot" style="background:' + c.color + '"></span>Cause area 0' + (i + 1) + '</div><h3 style="margin-top:16px;font-size:32px">' + esc(c.name) + "</h3><p>" + esc(c.blurb) + "</p></div>" +
           '<div class="muted small" style="margin-top:16px">' + (deals.length ? money(amt) + " committed across " + deals.length + " deal" + (deals.length > 1 ? "s" : "") : "Pipeline in diligence") + "</div>";
         if (deals[0]) { right.innerHTML = tomb(deals[0]); cap.textContent = deals[0].name + " · " + deals[0].location; }
         else { right.innerHTML = '<div style="padding:60px 24px;text-align:center" class="muted">Your organization could be here.<br><a href="get-involved.html#apply">Apply for funding</a></div>'; cap.textContent = ""; }
